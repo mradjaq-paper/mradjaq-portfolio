@@ -11,6 +11,9 @@ export default defineConfig({
   resolve: {
     alias: {
       "@": root,
+      "@assets": path.resolve(root, "assets"),
+      "@layout": path.resolve(root, "layout"),
+      "@sections": path.resolve(root, "sections"),
     } as AliasOptions
   }
 })
